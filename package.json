@@ -50,6 +50,7 @@
   },
   "scripts": {
     "build": "tsc -b src --clean && tsc -b src && vite build",
+    "prepare": "npm run build",
     "dev": "tsc -b -w src",
     "test": "vitest -r ./test",
     "demo": "vite ./demo",

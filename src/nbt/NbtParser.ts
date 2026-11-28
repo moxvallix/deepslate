@@ -143,10 +143,8 @@ export namespace NbtParser {
 			const valueId = value.getId()
 			if (type === NbtType.End) {
 				type = valueId
-			} else if (valueId !== type) {
-				reader.cursor = start
-				throw reader.createError(`Can't insert ${NbtType[valueId]} into list of ${NbtType[type]}`)
 			}
+			
 			items.push(value)
 			if (!hasElementSeparator(reader)) {
 				break
